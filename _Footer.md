@@ -1,1 +1,1 @@
-manok
+`made with blood of the developers (2017-2019)`
